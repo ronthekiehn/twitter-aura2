@@ -26,7 +26,7 @@
     "axios": "^1.18.1",
     "colorthief": "^3.4.0",
     "html2canvas": "^1.4.1",
-    "mongodb": "^6.21.0",
+    "mongodb": "^7.9.0",
     "sharp": "^0.35.3"
   },
   "engines": {
